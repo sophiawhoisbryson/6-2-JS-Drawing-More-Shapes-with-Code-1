@@ -1,4 +1,4 @@
-//🟢Setup Procedure - Runs Once to Set The Canvas
+  //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
     background(255,255,255,100);
@@ -7,15 +7,17 @@ void setup() {
 
 //🟢Draw Procedure - Runs on Repeat
 void draw(){
-  fill(255,255,255);
+  fill(255,255,255,0);
   strokeWeight(3);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
-
+  rect(184,127,30,10);
+rect(177,105,10,10);
+rect(214,105,10,10);
+line(177,99,218,97)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
